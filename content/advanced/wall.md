@@ -198,8 +198,8 @@ sections:
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_074_800x600.jpg
         scrollerimagealt: null
-      - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_073_800x600.jpg
-        scrollerimagealt: null
+      - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1795900189/Red_Cow_in_Street.jpg
+        scrollerimagealt: Why is the Cow Red?
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_071_800x600.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_069_800x600.jpg
