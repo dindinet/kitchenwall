@@ -130,7 +130,7 @@ sections:
     scrollerimages:
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_057_800x578.jpg
         scrollerimagealt: null
-      - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_center,f_auto/as_is
+      - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1795890780/odge_windemere_sailing.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_059_800x559.jpg
         scrollerimagealt: null
@@ -154,7 +154,7 @@ sections:
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_024_478x600.jpg
         scrollerimagealt: null
-      - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_009_473x600.jpg
+      - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1795890780/Quarry_Camp_Cooking.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_008_800x489.jpg
         scrollerimagealt: null
