@@ -16,7 +16,7 @@ sections:
     arrowposition: sides
     scrollerimages:
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/img150_800x578.jpg
-        scrollerimagealt: null
+        scrollerimagealt: snow time fun
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/img149_800x549.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_south/img148_413x600.jpg
