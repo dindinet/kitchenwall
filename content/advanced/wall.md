@@ -155,7 +155,7 @@ sections:
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_024_478x600.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1795910760/camp_cookery_with_black_sides.jpg
-        scrollerimagealt: null
+        scrollerimagealt: 2 many cooks
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_008_800x489.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_006_757x600.jpg
