@@ -210,8 +210,8 @@ sections:
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_068_800x600.jpg
         scrollerimagealt: null
-      - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_072_450x600.jpg
-        scrollerimagealt: null
+      - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1796337095/Ornate_Prague_Doorway_with_Gay_Men.png
+        scrollerimagealt: Ornate Prague Doorway Men
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_067_800x600.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_066_800x575.jpg
