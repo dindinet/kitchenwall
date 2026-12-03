@@ -61,6 +61,31 @@
     .navbtns button.active{
       background: black;
     }
+    .navbtns {
+  counter-reset: photo;
+}
+
+.navbtns button {
+  counter-increment: photo;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid #000;
+  background: #fff;
+  margin: 0 5px;
+  cursor: pointer;
+  font: 600 13px/1 system-ui, sans-serif;
+  padding: 0;
+}
+
+.navbtns button::before {
+  content: counter(photo);
+}
+
+.navbtns button.active {
+  background: #000;
+  color: #fff;
+}
 </style>
 <div id="{{ $section.scrollername }}-pager" class="navbtns"></div>
 {{ end }} 
