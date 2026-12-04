@@ -222,7 +222,7 @@ sections:
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/DSC_0196_800x536.jpg
         scrollerimagealt: null
-      - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/DSC_0022.jpg
+      - scrollerimage: https://res.cloudinary.com/machi/image/upload/daveswoods.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/c_auto,h_670,w_1200,f_auto/bow-tie-boys
         scrollerimagealt: With a little assistance from AI.
