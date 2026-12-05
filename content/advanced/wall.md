@@ -7,7 +7,7 @@ sections:
     subtitleposition: above
     subtitle: "Welcome to "
     title: The Kitchen Wall
-  - arrowinout: out
+  - arrowsinout: out
     displaypager: true
     scrollby: 1
     scrollername: blog
@@ -61,9 +61,8 @@ sections:
     title: Kiptastic
     arrowcolor: "#ffffff"
     type: SliderSection
-    arrowsinout: out
     nextvisible: 5
-  - arrowinout: out
+  - arrowsinout: out
     displaypager: true
     scrollby: 1
     scrollername: blog2
@@ -118,9 +117,8 @@ sections:
     title: Faces
     arrowcolor: whitesmoke
     type: SliderSection
-    arrowsinout: in
     nextvisible: 5
-  - arrowinout: out
+  - arrowsinout: out
     displaypager: true
     scrollby: 1
     scrollername: blog3
@@ -174,9 +172,8 @@ sections:
     title: Places
     arrowcolor: whitesmoke
     type: SliderSection
-    arrowsinout: in
     nextvisible: 5
-  - arrowinout: out
+  - arrowsinout: out
     displaypager: true
     scrollby: 1
     scrollername: blog4
@@ -232,7 +229,6 @@ sections:
     title: Still Crazy
     arrowcolor: whitesmoke
     type: SliderSection
-    arrowsinout: in
     nextvisible: 5
 seo:
   title: The Kitchen Wall | Le mur de la cuisine | De keukenmuur | La parete della
