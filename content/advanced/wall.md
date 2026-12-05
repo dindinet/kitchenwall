@@ -5,9 +5,9 @@ url: /
 sections:
   - type: FullWidthHeadingSection
     subtitleposition: above
-    subtitle: " "
-    title: Welcome to The Kitchen Wall
-  - arrowinout: in
+    subtitle: "Welcome to "
+    title: The Kitchen Wall
+  - arrowinout: out
     displaypager: true
     scrollby: 1
     scrollername: blog
@@ -120,7 +120,7 @@ sections:
     type: SliderSection
     arrowsinout: in
     nextvisible: 5
-  - arrowinout: in
+  - arrowinout: out
     displaypager: true
     scrollby: 1
     scrollername: blog3
@@ -176,7 +176,7 @@ sections:
     type: SliderSection
     arrowsinout: in
     nextvisible: 5
-  - arrowinout: in
+  - arrowinout: out
     displaypager: true
     scrollby: 1
     scrollername: blog4
