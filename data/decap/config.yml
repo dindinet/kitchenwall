@@ -22,6 +22,17 @@ media_folder: "/assets/images"
 public_folder: "/images"
 
 collections:
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - name: "appearance"
+        label: "Appearance"
+        file: "data/settings.yaml"
+        fields:
+          - label: "Background Image"
+            name: "background_image"
+            widget: "image"
+            required: false
   - name: "advanced"
     label: "Advanced Pages"
     folder: "content/advanced"
