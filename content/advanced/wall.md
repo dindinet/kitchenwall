@@ -7,7 +7,7 @@ sections:
     subtitleposition: above
     subtitle: "Welcome to "
     title: The Kitchen Wall
-  - arrowsinout: out
+  - arrowinout: in
     displaypager: true
     scrollby: 1
     scrollername: blog
@@ -61,8 +61,9 @@ sections:
     title: Kiptastic
     arrowcolor: "#ffffff"
     type: SliderSection
+    arrowsinout: out
     nextvisible: 5
-  - arrowsinout: out
+  - arrowinout: in
     displaypager: true
     scrollby: 1
     scrollername: blog2
@@ -100,7 +101,7 @@ sections:
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_012_800x516.jpg
         scrollerimagealt: null
-      - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face,f_auto/Picture_013_452x600
+      - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1796581681/Jimmy_at_Murco.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_011_407x600.jpg
         scrollerimagealt: null
@@ -117,8 +118,9 @@ sections:
     title: Faces
     arrowcolor: whitesmoke
     type: SliderSection
+    arrowsinout: out
     nextvisible: 5
-  - arrowsinout: out
+  - arrowinout: in
     displaypager: true
     scrollby: 1
     scrollername: blog3
@@ -172,8 +174,9 @@ sections:
     title: Places
     arrowcolor: whitesmoke
     type: SliderSection
+    arrowsinout: out
     nextvisible: 5
-  - arrowsinout: out
+  - arrowinout: in
     displaypager: true
     scrollby: 1
     scrollername: blog4
@@ -229,6 +232,7 @@ sections:
     title: Still Crazy
     arrowcolor: whitesmoke
     type: SliderSection
+    arrowsinout: out
     nextvisible: 5
 seo:
   title: The Kitchen Wall | Le mur de la cuisine | De keukenmuur | La parete della
