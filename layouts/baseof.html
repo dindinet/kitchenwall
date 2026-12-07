@@ -51,7 +51,17 @@
         {{ if .Site.Params.favicon }}
         <link rel="icon" href="{{ $.Site.Params.favicon | relURL }}">
         {{ end }}
-        
+        <style>
+          .bg-video {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+      pointer-events: none;
+    }
+        </style>
     </head>
    <!-- <body style="background-image: url('https://res.cloudinary.com/machi/image/upload/v1793173098/black-tiles.svg');background-repeat: repeat;"> -->
 <body style="background-image: url('{{ site.Data.settings.background_image }}');
@@ -61,10 +71,13 @@
     background-attachment: fixed; /* Keeps the background still while scrolling */
     min-height: 100vh;
     margin: 0;">
+    
         
         <div id="thesite-wrap" class="site">
         
-          
+          <video class="bg-video" autoplay muted loop playsinline poster="background-fallback.jpg">
+    <source src="https://res.cloudinary.com/machi/video/upload/Animals_moving_slightly_in_loop_e1df0867.mp4" type="video/mp4" />
+  </video>
         
           <main id="content" class="site-content">
             {{ block "content" . }}{{ end }}
