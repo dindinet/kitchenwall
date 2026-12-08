@@ -99,7 +99,7 @@ sections:
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_020_525x600.jpg
         scrollerimagealt: null
-      - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_012_800x516.jpg
+      - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1796753930/iPhone_boozers.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1796581681/Jimmy_at_Murco.jpg
         scrollerimagealt: null
@@ -204,7 +204,7 @@ sections:
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_069_800x600.jpg
         scrollerimagealt: null
-      - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/DSC_0024.jpg
+      - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1796753984/stick_stick_beat_dog.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_070_800x600.jpg
         scrollerimagealt: null
