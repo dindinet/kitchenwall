@@ -12,8 +12,8 @@
       {{ $section_author := false }}
       {{ if $section.author }}
         {{ $author_id_kebab := replace (replace $section.author "data/team/" "") ".json" "" }}
-        {{ if index site.Data.team $author_id_kebab }}
-          {{ $section_author = index site.Data.team $author_id_kebab }}
+        {{ if index hugo.Data.team $author_id_kebab }}
+          {{ $section_author = index hugo.Data.team $author_id_kebab }}
         {{ end }}
       {{ end }}
 
@@ -21,8 +21,8 @@
       {{ if $section.category }}
         {{ $category_id := replace (replace $section.category "data/categories/" "") ".json" "" }}
         {{ $category_id = replace $category_id "-" "_" }}
-        {{ if index site.Data.categories $category_id }}
-          {{ $section_category = index site.Data.categories $category_id }}
+        {{ if index hugo.Data.categories $category_id }}
+          {{ $section_category = index hugo.Data.categories $category_id }}
         {{ end }}
       {{ end }}
 

@@ -1,6 +1,6 @@
-{{- $decap_config := site.Data.decap.config -}}
+{{- $decap_config := hugo.Data.decap.config -}}
 {{- $new_sections := slice -}}
-{{- range site.Data.decap.sections -}}
+{{- range hugo.Data.decap.sections -}}
     {{- $new_sections = $new_sections | append . -}}
 {{- end -}}
 
