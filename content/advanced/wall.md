@@ -111,7 +111,10 @@ sections:
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1798052744/DJF_sitting_portrait.jpg
         scrollerimagealt: null
-      - scrollerimage: https://res.cloudinary.com/machi/image/upload/f_auto/picture_1267x713
+      - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1798396683/Line_21st_with_Shirley-16x9.jpg
+        scrollerimagealt: Eckington Hall February 1986
+      - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1798396683/Shirley_leads_the_rowboat-16x9.jpg
+      - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1798396683/21st_birthday_Group_Portrait-16x9.jpg
     arrowsposition: sides
     visibleslides: 1
     subtitle: ""
