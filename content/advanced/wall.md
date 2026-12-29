@@ -135,7 +135,7 @@ sections:
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1795890780/odge_windemere_sailing.jpg
         scrollerimagealt: null
-      - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_059_800x559.jpg
+      - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1798586163/Coastal_Bicycle_Ride16x9.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_058_782x600.jpg
         scrollerimagealt: null
@@ -145,7 +145,7 @@ sections:
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_053_800x569.jpg
         scrollerimagealt: null
-      - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_051_800x565.jpg
+      - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1798586163/Boat_Divers_16x9.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_049_800x526.jpg
         scrollerimagealt: null
