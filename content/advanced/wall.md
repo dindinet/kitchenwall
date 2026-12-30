@@ -137,7 +137,7 @@ sections:
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1798586163/Coastal_Bicycle_Ride16x9.jpg
         scrollerimagealt: null
-      - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_058_782x600.jpg
+      - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1798674391/Ring_Riding_Windermere-16x9.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_056_800x467.jpg
         scrollerimagealt: null
