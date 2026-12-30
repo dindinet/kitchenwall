@@ -146,7 +146,7 @@ sections:
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_053_800x569.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/v1798586163/Boat_Divers_16x9.jpg
-        scrollerimagealt: null
+        scrollerimagealt: '"Never get out of the fucking boat!"'
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_049_800x526.jpg
         scrollerimagealt: null
       - scrollerimage: https://res.cloudinary.com/machi/image/upload/w_1200,h_674,c_auto,g_face/Picture_028_800x597.jpg
